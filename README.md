@@ -1,32 +1,54 @@
 # GrandLineX ELogger Bundle
 
-> Advanced logging support GrandlineX using electron-log
+> Writes the log of a GrandLineX app to a file, based on electron-log
 
-## Description
+[![npm](https://img.shields.io/npm/v/@grandlinex/bundle-elogger?logo=npm)](https://www.npmjs.com/package/@grandlinex/bundle-elogger)
+[![GitHub](https://img.shields.io/badge/GitHub-bundle--elogger-181717?logo=github)](https://github.com/GrandlineX/bundle-elogger)
+[![License](https://img.shields.io/npm/l/@grandlinex/bundle-elogger)](LICENSE)
 
-GrandLineX is an out-of-the-box server framework.
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=alert_status)](https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-elogger)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=coverage)](https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-elogger)
+[![Reliability](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=reliability_rating)](https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-elogger)
+[![Security](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=security_rating)](https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-elogger)
+[![Maintainability](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=sqale_rating)](https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-elogger)
 
+**[Documentation](https://www.grandlinex.com/docs/packages/bundle-elogger/)** · [API reference](https://www.grandlinex.com/bundle-elogger/) · [Changelog](CHANGELOG.md) · [Migration](MIGRATION.md)
 
-[![GitHub](https://badge.fury.io/gh/grandlinex%2Fbundle-sqlight.svg)](https://github.com/GrandlineX/bundle-elogger)
-[![NPM](https://img.shields.io/static/v1?label=NPM&message=Package&color=red&logo=NPM)](https://www.npmjs.com/package/@grandlinex/bundle-elogger)
-![TS](https://img.shields.io/static/v1?label=Language&message=TypeScript&color=blue&logo=TypeScript)
+Part of [GrandLineX](https://www.grandlinex.com/), a modular TypeScript framework for servers and desktop apps.
 
+> **Version 4 is an alpha version.** Install it with the tag `alpha`, without it npm installs
+> the latest stable version. All GrandLineX packages need the same major and minor version.
 
-### Status
-![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=alert_status)
-![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=security_rating)
-![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=sqale_rating)
-![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=reliability_rating)
-![Coverage](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=coverage)
+## Install
 
-### Issues
-![Bugs](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=bugs)
-![Vulnerabilities](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=vulnerabilities)
-![Code Smells](https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-elogger&metric=code_smells)
+```sh
+npm install @grandlinex/bundle-elogger@alpha
+```
 
+## Usage
 
+```ts
+import { Kernel } from '@grandlinex/kernel';
+import { ELogger } from '@grandlinex/bundle-elogger';
 
+const kernel = new Kernel({
+  appName: 'Shop',
+  appCode: 'shop',
+  logger: (current) => new ELogger(current),
+});
+```
 
-## Documentation
-- [Documentation](https://grandlinex.github.io/bundle-elogger/)
-- [GrandLineX Docs](https://grandlinex.github.io/docs/)
+`CoreKernel` and `ElectronKernel` have the same option. The log goes to the console and to
+the file `main.log`.
+
+| Setting | |
+| --- | --- |
+| `GLOBAL_PATH_LOG` | Folder for the file. Without it the folder for temporary files |
+| `GLOBAL_LOG_LEVEL` | What is logged, `warn` by default |
+
+Outside of Electron, your `package.json` needs a `name`. Otherwise nothing is written to the
+file.
+
+## License
+
+[BSD-3-Clause](LICENSE)

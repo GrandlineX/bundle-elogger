@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 ## [4.0.0-alpha.1] - Unreleased
 ### Changed
 - Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+- The README describes installation, use and settings, and links to the new documentation
+- The npm package no longer contains the settings of the build
 ### Fixed
 - `ELogger` works in ES modules, before it stopped with `Cannot read properties of undefined (reading 'file')`
 

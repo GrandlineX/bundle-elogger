@@ -1,5 +1,10 @@
 # Migration
 
+## From 3.0 to 4.0
+
+Update `@grandlinex/core` and this bundle together, they need the same version. `ELogger`
+stays as it is, and it also works in ES modules now.
+
 ## From 2.0 to 3.0
 
 Update `@grandlinex/core` to 3.0.0 as well. The changes of `core` apply as well, see its

@@ -1,7 +1,7 @@
 {
   "name": "@grandlinex/bundle-elogger",
   "version": "4.0.0-alpha.1",
-  "description": "",
+  "description": "Writes the log of a GrandLineX app to a file, based on electron-log",
   "type": "module",
   "exports": {
     ".": {
@@ -66,6 +66,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/GrandlineX/bundle-elogger"
+    "url": "git+https://github.com/GrandlineX/bundle-elogger.git"
+  },
+  "homepage": "https://www.grandlinex.com/docs/packages/bundle-elogger/",
+  "bugs": {
+    "url": "https://github.com/GrandlineX/bundle-elogger/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
