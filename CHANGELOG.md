@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 ## [4.0.0-alpha.1] - Unreleased
 ### Changed
 - Breaking: needs exactly `@grandlinex/core` 4.0.0-alpha.1
+### Fixed
+- `ELogger` works in ES modules, before it stopped with `Cannot read properties of undefined (reading 'file')`
 
 ## [3.0.0] - 2026-08-22
 Contains breaking changes, see [MIGRATION.md](MIGRATION.md).

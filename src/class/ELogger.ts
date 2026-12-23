@@ -1,9 +1,9 @@
 import * as Path from 'path';
 import { CoreLogger, type ICoreKernel } from '@grandlinex/core';
-import * as log from 'electron-log';
+import log, { type LogFunctions } from 'electron-log';
 
 export default class ELogger extends CoreLogger {
-  logger: Map<string, log.LogFunctions>;
+  logger: Map<string, LogFunctions>;
 
   logError: undefined | ((message: string) => void);
 
@@ -18,7 +18,7 @@ export default class ELogger extends CoreLogger {
     this.logError = error;
     log.transports.file.resolvePathFn = () => Path.join(path, 'main.log');
     // this.logger = log.scope(scope);
-    this.logger = new Map<string, log.LogFunctions>();
+    this.logger = new Map<string, LogFunctions>();
 
     this.log = this.log.bind(this);
     this.error = this.error.bind(this);
@@ -28,9 +28,9 @@ export default class ELogger extends CoreLogger {
     this.verbose = this.verbose.bind(this);
   }
 
-  getLogger(channel: string): log.LogFunctions {
+  getLogger(channel: string): LogFunctions {
     if (this.logger.has(channel)) {
-      return this.logger.get(channel) as log.LogFunctions;
+      return this.logger.get(channel) as LogFunctions;
     }
     const scope = log.scope(channel);
     this.logger.set(channel, scope);
