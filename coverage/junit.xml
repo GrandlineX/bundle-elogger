@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="223" failures="0" errors="0" time="5.619627921">
+    <testsuite name="tests/build.test.ts" timestamp="2026-12-24T01:32:37.660Z" hostname="runnervmee2he" tests="2" failures="0" errors="0" skipped="0" time="0.409678497">
+        <testcase classname="tests/build.test.ts" name="writes a log as ES module" time="0.084798048">
+        </testcase>
+        <testcase classname="tests/build.test.ts" name="writes a log as CommonJS" time="0.062515947">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/core.test.ts" timestamp="2026-12-24T01:32:37.661Z" hostname="runnervmee2he" tests="221" failures="0" errors="0" skipped="0" time="5.209949424">
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; preload" time="0.004568965">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; start kernel" time="1.027150633">
+            <system-out>
+01:32:32.393 (kernel) › [ [32m&apos;Starting Kernel&apos;[39m ]
+01:32:32.398 (kernel) › [ [32m&apos;⊢ Code:           tkernel&apos;[39m ]
+01:32:32.398 (kernel) › [ [32m&apos;⊢ Version:        4.0.0&apos;[39m ]
+01:32:32.398 (kernel) › [ [32m&apos;⊢ Mode:           Prod&apos;[39m ]
+01:32:32.399 (kernel) › [ [32m&apos;⊢ Mod count:      2&apos;[39m ]
+01:32:32.399 (kernel) › [ [32m&apos;⊢ Action count:   1&apos;[39m ]
+01:32:32.399 (kernel) › [ [32m&apos;⊢ Service count:  2&apos;[39m ]
+01:32:32.399 (kernel) › [ [32m&apos;⊢ Log level:      0&apos;[39m ]
+01:32:32.400 (kernel) › [ [32m&apos;Run startup script&apos;[39m ]
+01:32:32.401 (kernel) › [
+  [32m&apos;Global folder for GLOBAL_FOLDER_DEV @/home/runner/work/bundle-elogger/bundle-elogger/data/config/TestKernel/dev created&apos;[39m
+]
+01:32:32.401 (kernel) › [
+  [32m&apos;Global folder for GLOBAL_FOLDER_RES @/home/runner/work/bundle-elogger/bundle-elogger/res created&apos;[39m
+]
+01:32:32.402 (kernel) › [
+  [32m&apos;Global folder for GLOBAL_FOLDER_RES_IMAGE @/home/runner/work/bundle-elogger/bundle-elogger/res/image created&apos;[39m
+]
+01:32:32.402 (kernel) › [ [32m&apos;pre&apos;[39m ]
+
+01:32:32.404 (kernel) › [ [32m&apos;Startup script complete&apos;[39m ]
+01:32:32.404 (kernel) › [ [32m&apos;Run launcher&apos;[39m ]
+
+01:32:32.407 (kernel) › [ [32m&apos;core-load&apos;[39m ]
+
+01:32:32.408 (dbcore) › [ [32m&apos;no structure&apos;[39m ]
+
+01:32:32.409 (cache-inMemCache-core) › [ [32m&apos;Init cache:cache-inMemCache-core&apos;[39m ]
+
+01:32:32.410 (coreModule)            › [ [32m&apos;run-before-service&apos;[39m ]
+
+01:32:32.410 (background-service)    › [ [32m&apos;Starting&apos;[39m ]
+
+01:32:32.411 (kernel)                › [ [32m&apos;load&apos;[39m ]
+
+01:32:32.411 (testBaseModuleModule)  › [ [32m&apos;run-before-service&apos;[39m ]
+
+01:32:32.413 (BR:bridgeModule =&gt; testModule) › [ [32m&apos;connected&apos;[39m ]
+
+01:32:32.414 (testModuleModule)              › [ [32m&apos;FirstTHIS&apos;[39m ]
+01:32:32.416 (testModuleModule)              › [ [32m&apos;triggerBundleInit&apos;[39m ]
+
+01:32:32.416 (kernel)                        › [ [32m&apos;load&apos;[39m ]
+
+01:32:32.416 (testModuleModule)              › [ [32m&apos;triggerBundleInit&apos;[39m ]
+
+01:32:32.417 (dbtestModule)                  › [ [32m&apos;no structure&apos;[39m ]
+
+01:32:32.420 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:32.420 (cache-inMemCache-testModule)   › [ [32m&apos;Init cache:cache-inMemCache-testModule&apos;[39m ]
+
+01:32:32.421 (test-action)                   › [ [32m&apos;register&apos;[39m ]
+01:32:32.421 (testModuleModule)              › [ [32m&apos;run-before-service&apos;[39m ]
+
+01:32:32.421 (background-service)            › [ [32m&apos;Starting&apos;[39m ]
+
+01:32:32.423 (background-service)            › [ [32m&apos;RUNNING&apos;[39m ]
+01:32:32.423 (background-service)            › [ [32m&apos;run&apos;[39m ]
+
+01:32:32.424 (background-service)            › [ [32m&apos;RUNNING&apos;[39m ]
+01:32:32.425 (background-service)            › [ [32m&apos;run&apos;[39m ]
+
+01:32:33.415 (bridgeModuleModule)            › [ [32m&apos;LaterTHIS&apos;[39m ]
+
+01:32:33.415 (bridgeModuleModule)            › [ [32m&apos;run-before-service&apos;[39m ]
+
+01:32:33.416 (testModuleModule)              › [ [32m&apos;run-startup&apos;[39m ]
+01:32:33.416 (bridgeModuleModule)            › [ [32m&apos;run-startup&apos;[39m ]
+
+01:32:33.416 (coreModule)                    › [ [32m&apos;run-startup&apos;[39m ]
+
+01:32:33.417 (testBaseModuleModule)          › [ [32m&apos;run-startup&apos;[39m ]
+
+01:32:33.417 (ex-test)                       › [ [32m&apos;Starting&apos;[39m ]
+
+01:32:33.418 (coreModule)                    › [ [32m&apos;run-final&apos;[39m ]
+
+01:32:33.418 (testBaseModuleModule)          › [ [32m&apos;run-final&apos;[39m ]
+
+01:32:33.418 (testModuleModule)              › [ [32m&apos;run-final&apos;[39m ]
+
+01:32:33.419 (bridgeModuleModule)            › [ [32m&apos;run-final&apos;[39m ]
+
+01:32:33.419 (kernel)                        › [ [32m&apos;start&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel info" time="0.000406639">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="start &gt; Clean start &gt; kernel folder" time="0.000959712">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getChild empty" time="0.001530479">
+            <system-err>
+01:32:33.422 (kernel)                        › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;Module invaldimodname not found&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getOffline" time="0.000287737">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getAppCode" time="0.000817857">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getActionList" time="0.000150881">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; kernel extend &gt; getServiceList" time="0.000202338">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log" time="0.000381553">
+            <system-out>
+01:32:33.424 (kernel)                        › [ [32m&apos;log&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; debug" time="0.0004284">
+            <system-out>
+01:32:33.425 (kernel)                        › [ [32m&apos;debug&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; warn" time="0.000486899">
+            <system-err>
+01:32:33.425 (kernel)                        › [ [32m&apos;warn&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; error" time="0.000587809">
+            <system-err>
+01:32:33.426 (kernel)                        › [ [32m&apos;error&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; verbose" time="0.000564064">
+            <system-out>
+01:32:33.426 (kernel)                        › [ [32m&apos;verbose&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; lError" time="0.000469237">
+            <system-err>
+01:32:33.427 (kernel)                        › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;TestError&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.00064799">
+            <system-out>
+01:32:33.427 (kernel)                        › [ { test: [32m&apos;test&apos;[39m }, { test: [32m&apos;test&apos;[39m } ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(kernel): &gt; log - object" time="0.000489986">
+            <system-out>
+01:32:33.428 (kernel)                        › [ { test: [32m&apos;test&apos;[39m }, { test: [32m&apos;test&apos;[39m } ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log" time="0.00026227">
+            <system-out>
+01:32:33.428 (testBaseModuleModule)          › [ [32m&apos;log&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; debug" time="0.000246531">
+            <system-out>
+01:32:33.429 (testBaseModuleModule)          › [ [32m&apos;debug&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; warn" time="0.000679479">
+            <system-err>
+01:32:33.429 (testBaseModuleModule)          › [ [32m&apos;warn&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; error" time="0.000340306">
+            <system-err>
+01:32:33.430 (testBaseModuleModule)          › [ [32m&apos;error&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; verbose" time="0.000432358">
+            <system-out>
+01:32:33.430 (testBaseModuleModule)          › [ [32m&apos;verbose&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; lError" time="0.0004069">
+            <system-err>
+01:32:33.430 (testBaseModuleModule)          › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;TestError&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.00040674">
+            <system-out>
+01:32:33.431 (testBaseModuleModule)          › [ { test: [32m&apos;test&apos;[39m }, { test: [32m&apos;test&apos;[39m } ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Default logger:(module): &gt; log - object" time="0.00041192">
+            <system-out>
+01:32:33.431 (testBaseModuleModule)          › [ { test: [32m&apos;test&apos;[39m }, { test: [32m&apos;test&apos;[39m } ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; DevMode &gt; switch" time="0.000291535">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; exist" time="0.000156101">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasPresenter" time="0.000247101">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasDb" time="0.000349132">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasCache" time="0.000250138">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasClient" time="0.000280534">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasServiceList" time="0.000794153">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; test_trigger" time="0.000526494">
+            <system-out>
+01:32:33.434 (test_trigger)                  › [ [32m&apos;TestTriggerService triggered with payload:&apos;[39m, [1mnull[22m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; hasBridges" time="0.000233897">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (testModule): &gt; Bridge: (null):" time="0.000558132">
+            <system-err>
+01:32:33.435 (testModuleModule)              › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;no bridge module found: modnotexist&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; exist" time="0.000129241">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasPresenter" time="0.000685831">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasDb" time="0.00019271">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasCache" time="0.000129412">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasClient" time="0.000119302">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasServiceList" time="0.000185346">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; test_trigger" time="0.000393745">
+            <system-out>
+01:32:33.437 (test_trigger)                  › [ [32m&apos;TestTriggerService triggered with payload:&apos;[39m, [1mnull[22m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; hasBridges" time="0.000231373">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Module: (bridgeModule): &gt; Bridge: (testModule):" time="0.000194493">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; set" time="0.0004287">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; exist" time="0.000185226">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; get" time="0.000227805">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Cache &gt; del" time="0.000144599">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; encrypt/decrypt" time="0.001156149">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; seeded hash" time="0.000301063">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; token gen" time="0.000955234">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Crypto &gt; keystore" time="0.001272978">
+            <system-out>
+01:32:33.442 (dbcore)                        › [ [32m&apos;no dependents&apos;[39m, [32m&apos;g_key&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; test tates" time="0.000280935">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; Service &gt; loop service cycle" time="2.003947077">
+            <system-out>
+01:32:33.444 (hello)                         › [ [32m&apos;RUNNING&apos;[39m ]
+
+01:32:33.454 (hello)                         › [ [32m&apos;try to stop service&apos;[39m ]
+
+01:32:35.446 (hello)                         › [ [32m&apos;Service Exit&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - all valid levels" time="0.000349873">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; getLogLevelFromString - unknown level throws" time="0.000324656">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; constructor with logLevel string" time="0.000169397">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with string" time="0.000173765">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setLogLevel with numeric LogLevel" time="0.00010739">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; isOnLevel" time="0.00022498">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setNoColor disables ANSI codes in output" time="0.000691712">
+            <system-out>
+[E][2026-12-24 01:32:35](ch) msg
+[W][2026-12-24 01:32:35](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; setPrintTimestamp false omits timestamp" time="0.000381984">
+            <system-out>
+[L](ch) msg
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogger &gt; printObject=true with primitive arg hits non-object branch" time="0.000431135">
+            <system-out>
+[L][2026-12-24 01:32:35](ch) [&quot;primitive string arg&quot;,42]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with CoreLogger instance sets logger directly" time="0.000185546">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreLogChannel &gt; constructor with null sets logger to null" time="0.000173073">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; fromPW derives a 32-char key" time="0.000314417">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; constructor with invalid key length throws" time="0.000374169">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; isValid returns true for valid 32-char key" time="0.000161823">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; getUUID generates a valid UUID string" time="0.000250639">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - equal strings returns true" time="0.000154208">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - same length but different returns false" time="0.000116487">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; timeSavePWValidation - different lengths returns false" time="0.000142056">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; keyStoreLoad with non-existent id returns null" time="0.000156362">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="core &gt; CoreCryptoClient &gt; clientFromPW returns a client" time="0.000273952">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Database &gt; get version" time="0.000213619">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Database &gt; config test" time="0.000378387">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; TestDatabase &gt; get version" time="0.000142647">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; TestDatabase &gt; isConnected" time="0.000129753">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; TestDatabase &gt; test entity" time="0.000574373">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; TestDatabase &gt; manual update" time="0.001716957">
+            <system-out>
+01:32:35.455 (dbtestModule)                  › [ [32m&apos;0-&gt;1&apos;[39m ]
+
+01:32:35.456 (dbtestModule)                  › [ [32m&apos;Update DB from 0 to 1 successful&apos;[39m ]
+01:32:35.456 (dbtestModule)                  › [ [32m&apos;1-&gt;2&apos;[39m ]
+
+01:32:35.456 (dbtestModule)                  › [ [32m&apos;Update DB from 1 to 2 successful&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; get wrapper class" time="0.000519159">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new" time="0.000240479">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new - failing" time="0.004642492">
+            <system-err>
+01:32:35.458 (dbtestModule)                  › [
+  [32m&apos;G-ERR:&apos;[39m,
+  [32m&apos;validation failed for test_entity create\nInvalid Fields:e_id&apos;[39m
+]
+
+Promise returned by `expect(actual).rejects.toThrow()` was not awaited. Vitest currently auto-awaits hanging assertions at the end of the test, but this will cause the test to fail in the next Vitest major. Please remember to await the assertion.
+    at /home/runner/work/bundle-elogger/bundle-elogger/node_modules/@grandlinex/core/dist/dev/index.mjs:671:8
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new 2" time="0.000370553">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new 3" time="0.000236171">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new 4" time="0.000249175">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; create new 5" time="0.000212898">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; get by id" time="0.000305491">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search id" time="0.000875656">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search fk id" time="0.00034818">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search bob" time="0.000333994">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search multi 01" time="0.000269814">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search multi 02" time="0.000271197">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search multi 03" time="0.000303748">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search bob like" time="0.000284211">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search les age" time="0.000380842">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search greater age" time="0.00028408">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search multiple" time="0.00024098">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search in" time="0.000259145">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search notIn" time="0.000220882">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search between" time="0.00027814">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search isNull" time="0.000223698">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search isNotNull" time="0.000211515">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search startsWith" time="0.000241782">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search endsWith" time="0.00025154">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; listing search bob check date" time="0.000271136">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; find entity by id" time="0.000231002">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; update" time="0.000488402">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; update-bulk" time="0.000705217">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; count all" time="0.000212497">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; count with search" time="0.000195445">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; exists - true" time="0.000203901">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; exists - false" time="0.000176239">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; upsert - update existing" time="0.000504342">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; upsert - create new" time="0.000550459">
+            <system-out>
+01:32:35.472 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; findOrCreate - existing" time="0.000428661">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; findOrCreate - new" time="0.000577198">
+            <system-out>
+01:32:35.473 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; delete-bulk" time="0.000692955">
+            <system-out>
+01:32:35.474 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; delete" time="0.001522965">
+            <system-out>
+01:32:35.475 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity_linked&apos;[39m ]
+
+01:32:35.475 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.475 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(noCache): &gt; full validation" time="0.000215262">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; get wrapper class" time="0.000153908">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new" time="0.000140072">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new - failing" time="0.001100426">
+            <system-err>
+01:32:35.477 (dbtestModule)                  › [
+  [32m&apos;G-ERR:&apos;[39m,
+  [32m&apos;validation failed for test_entity create\nInvalid Fields:e_id&apos;[39m
+]
+
+Promise returned by `expect(actual).rejects.toThrow()` was not awaited. Vitest currently auto-awaits hanging assertions at the end of the test, but this will cause the test to fail in the next Vitest major. Please remember to await the assertion.
+    at /home/runner/work/bundle-elogger/bundle-elogger/node_modules/@grandlinex/core/dist/dev/index.mjs:671:8
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new 2" time="0.00023009">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new 3" time="0.000172602">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new 4" time="0.000145982">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; create new 5" time="0.000130615">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; get by id" time="0.000200205">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search id" time="0.000175618">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search fk id" time="0.000152705">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search bob" time="0.000188652">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search multi 01" time="0.000164959">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search multi 02" time="0.000162353">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search multi 03" time="0.00025149">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search bob like" time="0.000173884">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search les age" time="0.000201266">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search greater age" time="0.000172062">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search multiple" time="0.000180557">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search in" time="0.000205885">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search notIn" time="0.000151483">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search between" time="0.000290273">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search isNull" time="0.000168074">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search isNotNull" time="0.000150501">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search startsWith" time="0.000153456">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search endsWith" time="0.000150702">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; listing search bob check date" time="0.000235961">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; find entity by id" time="0.000159889">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; update" time="0.000243926">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; update-bulk" time="0.000763066">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; count all" time="0.00009614">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; count with search" time="0.000093425">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; exists - true" time="0.000087994">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; exists - false" time="0.000091761">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; upsert - update existing" time="0.000194574">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; upsert - create new" time="0.00045985">
+            <system-out>
+01:32:35.484 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; findOrCreate - existing" time="0.000243625">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; findOrCreate - new" time="0.00056191">
+            <system-out>
+01:32:35.485 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; delete-bulk" time="0.000457004">
+            <system-out>
+01:32:35.485 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; delete" time="0.001160909">
+            <system-out>
+01:32:35.486 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity_linked&apos;[39m ]
+
+01:32:35.486 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.486 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Entity :(withCache): &gt; full validation" time="0.000134652">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; get wrapper class" time="0.000235349">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; create new" time="0.013180456">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; listing search id limit 0" time="0.000229359">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; listing search id limit 1" time="0.000217196">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; listing search id limit 2" time="0.000207497">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; test offset" time="0.00025729">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; listing search id limit ASC DESC" time="0.001149898">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(noCache): &gt; delete" time="0.032582687">
+            <system-out>
+01:32:35.503 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.503 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.504 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.504 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.504 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.505 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.505 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.505 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.506 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.506 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.506 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.507 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.507 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.508 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.508 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.509 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.509 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.509 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.509 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.510 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.510 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.510 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.511 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.511 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.511 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.512 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.512 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.512 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.513 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.513 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.513 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.514 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.514 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.514 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.514 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.515 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.515 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.517 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.517 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.518 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.518 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.518 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.519 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.519 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.519 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.519 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.520 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.520 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.520 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.520 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.521 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.521 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.521 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.521 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.522 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.522 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.522 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.523 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.523 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.523 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.523 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.524 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.524 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.524 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.525 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.525 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.525 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.525 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.526 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.526 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.526 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.526 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.527 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.527 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.527 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.528 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.528 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.528 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.528 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.529 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.529 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.529 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.530 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.530 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.530 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.531 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.531 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.531 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.531 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.532 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.532 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.532 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.533 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.533 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.533 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.533 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.534 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.534 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.534 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.535 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; get wrapper class" time="0.000205554">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; create new" time="0.011856302">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; listing search id limit 0" time="0.0002359">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; listing search id limit 1" time="0.000141534">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; listing search id limit 2" time="0.000151423">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; test offset" time="0.000165118">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; listing search id limit ASC DESC" time="0.000490957">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; Bulk Entity :(withCache): &gt; delete" time="0.030496581">
+            <system-out>
+01:32:35.549 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.549 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.549 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.550 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.550 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.550 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.551 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.551 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.551 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.552 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.552 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.552 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.552 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.552 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.553 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.553 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.554 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.554 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.554 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.555 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.555 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.555 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.555 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.556 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.556 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.557 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.557 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.557 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.557 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.558 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.558 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.558 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.559 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.559 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.559 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.559 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.560 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.560 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.560 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.560 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.561 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.561 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.561 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.562 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.562 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.562 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.563 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.563 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.563 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.563 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.564 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.564 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.564 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.564 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.565 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.565 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.565 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.565 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.566 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.566 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.566 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.566 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.567 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.567 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.568 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.568 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.568 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.569 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.569 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.570 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.570 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.571 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.571 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.571 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.572 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.572 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.572 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.572 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.573 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.573 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.574 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.574 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.574 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.575 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.575 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.575 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.575 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.576 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.576 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.576 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.576 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.577 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.577 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.577 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.577 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.578 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.578 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.578 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.579 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+01:32:35.579 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; prepare" time="0.000124602">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getCurrenDBVersion" time="0.000141625">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; isConnected" time="0.000101149">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; execScripts" time="0.000159047">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; queryScript" time="0.000639344">
+            <system-err>
+01:32:35.580 (dbtestModule)                  › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;InMemDB does not support SQL&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; setConfig, getConfig, configExist, removeConfig" time="0.000361345">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getRawDBObject" time="0.000162032">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getEntityWrapper" time="0.00014481">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getConfigStore via CoreElement" time="0.000124582">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getCClient via CoreElement" time="0.000109675">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; createEntity and getEntityById" time="0.000201225">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getEntityBulkById" time="0.000338232">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; updateEntity" time="0.000218158">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; updateBulkEntity" time="0.000150812">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getEntityList" time="0.000117339">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; findEntity" time="0.000296925">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; countEntity" time="0.000113763">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; initEntity" time="0.000132378">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; deleteEntityById" time="0.00036364">
+            <system-out>
+01:32:35.583 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; deleteEntityBulkById" time="0.000416218">
+            <system-out>
+01:32:35.583 (dbtestModule)                  › [ [32m&apos;no dependents&apos;[39m, [32m&apos;test_entity&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; countEntity - after" time="0.000196767">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; getCache" time="0.000227355">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; populateMany with empty array returns []" time="0.000221604">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBPrefab delegating methods &gt; populate - field without foreignKey throws" time="0.00072232">
+            <system-err>
+01:32:35.585 (dbtestModule)                  › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;No foreignKey relation metadata found for field &quot;name&quot;&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBCon error paths &gt; getEntityWrapper - unknown entity throws" time="0.00042282">
+            <system-err>
+01:32:35.585 (dbcore)                        › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;Entity not registered: __NoSuchEntity__&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBCon error paths &gt; setUpdateChain - empty args logs and returns" time="0.000476711">
+            <system-err>
+01:32:35.586 (dbcore)                        › [ [32m&apos;No element in update chain&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; CoreDBCon error paths &gt; registerEntity - invalid entity (no @Entity decorator) throws" time="0.001661414">
+            <system-err>
+01:32:35.586 (dbtestModule)                  › [ [32m&apos;Invalid Entity: BadEntity&apos;[39m ]
+01:32:35.587 (dbtestModule)                  › [ [32m&apos;G-ERR:&apos;[39m, [32m&apos;Invalid Entity&apos;[39m ]
+
+            </system-err>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; DBEdgeCase edge cases &gt; runScripts returns empty array" time="0.000180167">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; DBEdgeCase edge cases &gt; aFilter modes via getEntityList &gt; not mode excludes matching value" time="0.000249405">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; DBEdgeCase edge cases &gt; aFilter modes via getEntityList &gt; updateEntity - entity not found throws" time="0.000290473">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; DBEdgeCase edge cases &gt; aFilter modes via getEntityList &gt; countEntity without search returns total" time="0.000131195">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="dbcon &gt; DBEdgeCase edge cases &gt; aFilter modes via getEntityList &gt; getEntityList with offset beyond length returns []" time="0.000194964">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; exit kernel" time="2.00221104">
+            <system-out>
+01:32:35.590 (kernel)                        › [ [32m&apos;stop&apos;[39m ]
+
+01:32:35.590 (ex-test)                       › [ [32m&apos;Stop&apos;[39m ]
+
+01:32:35.591 (background-service)            › [ [32m&apos;try to stop service&apos;[39m ]
+
+01:32:35.591 (background-service)            › [ [32m&apos;Service Exit&apos;[39m ]
+
+01:32:35.591 (cache-inMemCache-testModule)   › [ [32m&apos;Clear cache:cache-inMemCache-testModule&apos;[39m ]
+
+01:32:36.591 (hello)                         › [ [32m&apos;try to stop service&apos;[39m ]
+
+01:32:36.591 (hello)                         › [ [32m&apos;Service Exit&apos;[39m ]
+
+01:32:36.591 (background-service)            › [ [32m&apos;try to stop service&apos;[39m ]
+
+01:32:36.592 (background-service)            › [ [32m&apos;Service Exit&apos;[39m ]
+
+01:32:36.592 (cache-inMemCache-core)         › [ [32m&apos;Clear cache:cache-inMemCache-core&apos;[39m ]
+
+            </system-out>
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="end &gt; ShutDown &gt; cleanup" time="0.000821194">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; entity props" time="0.000190977">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; entity props empty" time="0.000123982">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; instance test" time="0.000129863">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; util test" time="0.000095739">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; e_id is primary key" time="0.00014476">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; name is valid" time="0.00014419">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; detect key not a column" time="0.000145722">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; simple data type" time="0.000389498">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; detect primaryKeyNull" time="0.00015515">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; detect invalidKey" time="0.00027329">
+        </testcase>
+        <testcase classname="tests/core.test.ts" name="orm &gt; annotation &gt; full validation" time="0.000207959">
+        </testcase>
+    </testsuite>
+</testsuites>
